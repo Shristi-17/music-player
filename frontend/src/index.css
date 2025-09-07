@@ -1,3 +1,25 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* For Webkit browsers (Chrome, Edge, Safari) */
+.playlist-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.playlist-scrollbar::-webkit-scrollbar-track {
+  background: #374151; /* dark gray track */
+  border-radius: 4px;
+}
+
+.playlist-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #16A34A; /* Tailwind cyan-400 */
+  border-radius: 4px;
+  border: 2px solid #374151; /* space around thumb */
+}
+
+/* Firefox */
+.playlist-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #16A34A #374151;
+}
